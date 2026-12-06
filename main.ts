@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "March 14, 2027 (Pi Day) — pi finally reaches its last digit, and mathematics, embarrassed by the error, deletes the universe to cover it up.";
+  "March 14, 2027 — pi hits its last digit, so embarrassed math deletes the universe to hide the typo.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line, "utf8");
